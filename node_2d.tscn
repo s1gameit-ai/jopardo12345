@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://8dlow350f2jh"]
+
+[ext_resource type="Texture2D" uid="uid://ugmnh7i1asvi" path="res://maxresdefault.jpg" id="1_wtcfe"]
+[ext_resource type="Theme" uid="uid://dd6rrnm7sb5nv" path="res://new_theme.tres" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://k6rhvxg8wv4h" path="res://control.gd" id="2_epypp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0e48y"]
+bg_color = Color(0.08078333, 0.08078336, 0.08078327, 1)
+
+[node name="Node2D" type="Node2D" unique_id=523148918]
+
+[node name="Maxresdefault" type="Sprite2D" parent="." unique_id=1142836376]
+position = Vector2(576, 324)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("1_wtcfe")
+
+[node name="Control" type="Control" parent="." unique_id=1236437877]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_epypp")
+
+[node name="Panel" type="Panel" parent="Control" unique_id=591891331]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme = ExtResource("2_0e48y")
+
+[node name="Label" type="Label" parent="Control/Panel" unique_id=1745562567]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 584.0
+offset_right = 640.0
+offset_bottom = 648.0
+text = "побед"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/Panel" unique_id=1644763638]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 270.0
+offset_right = 832.0
+offset_bottom = 526.0
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel/HBoxContainer" unique_id=1147606110]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/Panel/HBoxContainer/VBoxContainer" unique_id=2054811355]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ВОПРОС"
+
+[node name="Button" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer" unique_id=2015349981]
+layout_mode = 2
+text = "100
+"
+metadata/number = 0
+
+[node name="Button2" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer" unique_id=230791976]
+layout_mode = 2
+text = "200
+"
+
+[node name="Button3" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer" unique_id=1053755951]
+layout_mode = 2
+text = "300
+"
+
+[node name="Button4" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer" unique_id=1339780342]
+layout_mode = 2
+text = "400
+"
+
+[node name="Button5" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer" unique_id=1792095631]
+layout_mode = 2
+text = "500
+"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Control/Panel/HBoxContainer" unique_id=1158112058]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/Panel/HBoxContainer/VBoxContainer2" unique_id=133168082]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ВОПРОС"
+
+[node name="Button" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer2" unique_id=636236323]
+layout_mode = 2
+text = "100
+"
+
+[node name="Button2" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer2" unique_id=1718995772]
+layout_mode = 2
+text = "200
+"
+
+[node name="Button3" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer2" unique_id=297217942]
+layout_mode = 2
+text = "300
+"
+
+[node name="Button4" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer2" unique_id=221189883]
+layout_mode = 2
+text = "400
+"
+
+[node name="Button5" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer2" unique_id=1532266306]
+layout_mode = 2
+text = "500
+"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="Control/Panel/HBoxContainer" unique_id=1648268929]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/Panel/HBoxContainer/VBoxContainer3" unique_id=724877250]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ВОПРОС"
+
+[node name="Button" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer3" unique_id=446863070]
+layout_mode = 2
+text = "100
+"
+
+[node name="Button2" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer3" unique_id=1027837006]
+layout_mode = 2
+text = "200
+"
+
+[node name="Button3" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer3" unique_id=1587203042]
+layout_mode = 2
+text = "300
+"
+
+[node name="Button4" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer3" unique_id=1211494995]
+layout_mode = 2
+text = "400
+"
+
+[node name="Button5" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer3" unique_id=811751510]
+layout_mode = 2
+text = "500
+"
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="Control/Panel/HBoxContainer" unique_id=2071273241]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/Panel/HBoxContainer/VBoxContainer4" unique_id=1835222835]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ВОПРОС"
+
+[node name="Button" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer4" unique_id=338779711]
+layout_mode = 2
+text = "100
+"
+
+[node name="Button2" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer4" unique_id=953625909]
+layout_mode = 2
+text = "200
+"
+
+[node name="Button3" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer4" unique_id=1680376731]
+layout_mode = 2
+text = "300
+"
+
+[node name="Button4" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer4" unique_id=958166738]
+layout_mode = 2
+text = "400
+"
+
+[node name="Button5" type="Button" parent="Control/Panel/HBoxContainer/VBoxContainer4" unique_id=144764337]
+layout_mode = 2
+text = "500
+"
+
+[node name="Panel2" type="Panel" parent="Control" unique_id=370922378]
+visible = false
+layout_mode = 0
+offset_left = 320.0
+offset_top = 120.0
+offset_right = 832.0
+offset_bottom = 526.0
+theme = ExtResource("2_0e48y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_0e48y")
+
+[node name="Label" type="Label" parent="Control/Panel2" unique_id=632284691]
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 155.0
+pivot_offset = Vector2(287, 98)
+theme_override_font_sizes/font_size = 20
+text = "J<S<<S<S<"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_trim_flags = 0
+clip_text = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel2" unique_id=1105209277]
+layout_mode = 0
+offset_top = 155.0
+offset_right = 512.0
+offset_bottom = 406.0
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/Panel2/VBoxContainer" unique_id=2078020963]
+layout_mode = 2
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel2/VBoxContainer/HBoxContainer" unique_id=1169345067]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Control/Panel2/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=555546185]
+layout_mode = 2
+text = "КНОПКА"
+
+[node name="Button2" type="Button" parent="Control/Panel2/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1689222726]
+layout_mode = 2
+text = "КНОПКА"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Control/Panel2/VBoxContainer/HBoxContainer" unique_id=1335408040]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Control/Panel2/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=2146711391]
+layout_mode = 2
+text = "КНОПКА"
+
+[node name="Button2" type="Button" parent="Control/Panel2/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=1739306053]
+layout_mode = 2
+text = "КНОПКА"
+
+[node name="Button" type="Button" parent="Control/Panel2/VBoxContainer" unique_id=1132797944]
+visible = false
+layout_mode = 2
+text = "КНОПКА"
+
+[connection signal="pressed" from="Control/Panel/HBoxContainer/VBoxContainer/Button" to="Control" method="_on_button_pressed_vopros" flags=18]
+[connection signal="pressed" from="Control/Panel2/VBoxContainer/HBoxContainer/VBoxContainer/Button" to="Control" method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Control/Panel2/VBoxContainer/Button" to="Control" method="_on_button_pressed"]
